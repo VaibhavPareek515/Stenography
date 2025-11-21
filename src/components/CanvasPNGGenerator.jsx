@@ -133,7 +133,7 @@ export function CanvasEncoder() {
         <section className="panel">
             <h2>Encode Message</h2>
 
-            <p>Generate a new canvas image and upload it with your secret message.</p>
+            <p>Generate a new AI image and upload it with your secret message.</p>
 
             <label className="field">
                 <span>Secret message</span>
@@ -285,3 +285,4 @@ export function CanvasDecoder() {
 }
 
 export default CanvasEncoder;
+
